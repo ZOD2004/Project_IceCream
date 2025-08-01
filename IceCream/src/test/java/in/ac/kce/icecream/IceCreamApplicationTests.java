@@ -1,0 +1,13 @@
+package in.ac.kce.icecream;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class IceCreamApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
